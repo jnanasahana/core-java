@@ -1,0 +1,26 @@
+class TeamLead {
+    static void guide() {
+        System.out.println("TeamLead: Guiding the technical implementation.");
+        SeniorEngineer.design();
+    }
+}
+
+class SeniorEngineer {
+    static void design() {
+        System.out.println("SeniorEngineer: Designing system architecture.");
+        Engineer.code();
+    }
+}
+
+class Engineer {
+    static void code() {
+        System.out.println("Engineer: Writing clean, modular code.");
+        DevOps.cicd();
+    }
+}
+
+class DevOps {
+    static void cicd() {
+        System.out.println("DevOps: Deploying via CI/CD pipelines.");
+    }
+}

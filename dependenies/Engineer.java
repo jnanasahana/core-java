@@ -1,0 +1,12 @@
+class Engineer {
+    static void code() {
+        System.out.println("Engineer: Writing clean, modular code.");
+        DevOps.cicd();
+    }
+}
+
+class DevOps {
+    static void cicd() {
+        System.out.println("DevOps: Deploying via CI/CD pipelines.");
+    }
+}
